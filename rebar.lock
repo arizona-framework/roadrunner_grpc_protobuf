@@ -1,8 +1,8 @@
 {"1.2.0",
-[{<<"roadrunner">>,{pkg,<<"roadrunner">>,<<"0.17.0-rc.3">>},0}]}.
+[{<<"roadrunner">>,{pkg,<<"roadrunner">>,<<"0.17.0-rc.4">>},0}]}.
 [
 {pkg_hash,[
- {<<"roadrunner">>, <<"96C08C7DAE3D603BD15F3769D37D0D18181FA2AB8C00727DD7DCB16EDA6B10E6">>}]},
+ {<<"roadrunner">>, <<"22A58B22B3BBD97F1BEB7530DDD374C6D94546A5DB3F35E7D32AF0E4BD86B349">>}]},
 {pkg_hash_ext,[
- {<<"roadrunner">>, <<"32455B6C0FDE614DC22BA0342790EFA4B6DC0252C5998A23FF245417D20D59D7">>}]}
+ {<<"roadrunner">>, <<"E8FB9E0ACEC3C959349D3F055AA3EDF5971A98B2FFEC49CC2D0841B156F4B4D7">>}]}
 ].
