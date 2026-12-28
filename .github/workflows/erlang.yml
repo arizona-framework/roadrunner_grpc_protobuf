@@ -72,7 +72,7 @@ jobs:
       - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24
         with:
           otp-version: ${{ matrix.otp }}
-          rebar3-version: "3"
+          rebar3-version: "3.28.1"
 
       - name: Test
         run: rebar3 do eunit, ct
@@ -100,11 +100,11 @@ jobs:
       - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24
         with:
           otp-version: ${{ matrix.otp }}
-          rebar3-version: "3"
+          rebar3-version: "3.28.1"
 
       - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: "1.26"
+          go-version: "1.26.12"
           cache: false
 
       - name: Compile test profile
