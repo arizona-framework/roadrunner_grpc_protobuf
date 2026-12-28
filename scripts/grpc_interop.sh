@@ -30,7 +30,7 @@ PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$PROJECT_DIR"
 
 # renovate datasource: github-releases, depName: grpc/grpc-go
-GRPC_GO_VERSION="v1.85.0"
+GRPC_GO_VERSION="v1.86.0"
 # renovate datasource: github-releases, depName: fullstorydev/grpcurl
 GRPCURL_VERSION="v1.9.4"
 
